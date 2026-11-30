@@ -4967,16 +4967,16 @@
       "sp500_chg": 1.6,
       "vix": 23.809999465942383,
       "vix_chg": -11.16,
-      "krw": 1333.0,
-      "krw_chg": -0.78,
-      "gold": 3668.5,
-      "gold_chg": 3.75,
+      "krw": 1329.02001953125,
+      "krw_chg": -1.08,
+      "gold": 3639.60009765625,
+      "gold_chg": 2.94,
       "dxy": 104.01000213623047,
       "dxy_chg": 0.33,
       "ok": true
     },
     "fear_greed": {
-      "value": 11,
+      "value": 19,
       "classification": "Extreme Fear",
       "ok": true
     }
