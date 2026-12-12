@@ -5304,5 +5304,33 @@
       "classification": "Extreme Fear",
       "ok": true
     }
+  },
+  "2026-12-13": {
+    "m2": {
+      "ok": false
+    },
+    "rates": {
+      "ok": false
+    },
+    "market": {
+      "nasdaq": 23587.9609375,
+      "nasdaq_chg": 1.09,
+      "sp500": 7066.169921875,
+      "sp500_chg": 0.28,
+      "vix": 23.25,
+      "vix_chg": -11.36,
+      "krw": 1323.699951171875,
+      "krw_chg": -0.17,
+      "gold": 3743.699951171875,
+      "gold_chg": -0.06,
+      "dxy": 105.51000213623047,
+      "dxy_chg": -0.15,
+      "ok": true
+    },
+    "fear_greed": {
+      "value": 7,
+      "classification": "Extreme Fear",
+      "ok": true
+    }
   }
 }
