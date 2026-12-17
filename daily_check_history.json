@@ -5425,22 +5425,22 @@
       "ok": false
     },
     "market": {
-      "nasdaq": 23233.5078125,
-      "nasdaq_chg": 0.55,
-      "sp500": 6932.3701171875,
-      "sp500_chg": 0.56,
-      "vix": 24.579999923706055,
-      "vix_chg": -3.23,
-      "krw": 1356.4000244140625,
-      "krw_chg": 2.51,
-      "gold": 3643.5,
-      "gold_chg": -2.53,
-      "dxy": 106.54100036621094,
-      "dxy_chg": 0.78,
+      "nasdaq": 23448.498046875,
+      "nasdaq_chg": 1.48,
+      "sp500": 6974.080078125,
+      "sp500_chg": 1.17,
+      "vix": 23.770000457763672,
+      "vix_chg": -6.42,
+      "krw": 1349.5,
+      "krw_chg": 0.64,
+      "gold": 3693.39990234375,
+      "gold_chg": -1.2,
+      "dxy": 106.49600219726562,
+      "dxy_chg": 0.73,
       "ok": true
     },
     "fear_greed": {
-      "value": 6,
+      "value": 8,
       "classification": "Extreme Fear",
       "ok": true
     }
