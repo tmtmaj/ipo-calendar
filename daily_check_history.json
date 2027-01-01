@@ -5824,5 +5824,21 @@
       "classification": "Extreme Fear",
       "ok": true
     }
+  },
+  "2027-01-01": {
+    "m2": {
+      "ok": false
+    },
+    "rates": {
+      "ok": false
+    },
+    "market": {
+      "ok": false
+    },
+    "fear_greed": {
+      "value": 19,
+      "classification": "Extreme Fear",
+      "ok": true
+    }
   }
 }
